@@ -1,0 +1,3 @@
+# C++11 companion
+
+This fixed-memory-interface starter stores document token sets in an in-memory ordered map. It validates nonempty IDs (maximum 64 bytes) and text size (maximum 64 KiB), supports replacement/deletion and deterministic AND/OR retrieval. Scores are matching-term counts, not Python's Unicode-aware BM25 ranking. Tokenization is ASCII-oriented; no persistence, stemming, phrase search or access control. Existing Python implementation and tests remain authoritative. Build with CMake and run CTest. Host tests do not validate production search relevance or memory budgets on a microcontroller.
